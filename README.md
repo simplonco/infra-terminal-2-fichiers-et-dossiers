@@ -4,7 +4,7 @@ description: "Découvre comment manipuler les fichiers et les dossiers avec le t
 show_toc: true
 ---
 
-# Introduction
+## Introduction
 
 Le terminal est souvent utilisé pour **manipuler des répertoires et des fichiers**.
 Avec ton terminal, tu peux **créer et supprimer des répertoires**, créer des **fichiers**, **copier** et **déplacer** des fichiers.
@@ -89,7 +89,7 @@ Le second `ls -l` indique que le dernier horodatage de modification a été fix�
 
 La commande `cp` est utilisée avec deux paramètres, à savoir la ou les *source(s)* et la *destination* (ou *cible*). Il peut y avoir plusieurs sources, mais il n'y a qu'une seule destination.
 
-#### Exemple 1: Copier un fichier
+### Exemple 1: Copier un fichier
 
 Nous créons ici deux copies du fichier `apple`, qui est la *source* dans les deux cas, la *destination* étant à chaque fois un nouveau fichier : `banana` or `orange`, chacun étant une copie exacte de `apple`.
 
@@ -104,7 +104,7 @@ Remarques:
 - Tu peux spécifier n'importe quel chemin pour la cible, comme indiqué dans le deuxième `cp`
 - `;` te permet de lancer plusieurs commandes en une seule ligne.
 
-#### Exemple 2 : Copier plusieurs fichiers dans un repertoire
+### Exemple 2 : Copier plusieurs fichiers dans un repertoire
 
 Ici, nous créons une copie de chacun des fruits dans le répertoire `fruits` :
 
@@ -119,7 +119,7 @@ Remarques:
 - Le `/` ajouté aux `fruits` est **optionnel** (même sans lui, `cp` déterminera si la cible est un fichier ou un répertoire).
 - Le concept des caractères *wildcard*: des caractères spéciaux permettent de spécifier simplement des ensembles de fichiers. Le caractère `*` seul signifie **"tous les fichiers "** ; `ap*` signifie "tous les fichiers commençant par `ap`" (donc "apple" et "apricot" correspondent).
 
-#### Exemple 3: faire une copie récursive
+### Exemple 3: faire une copie récursive
 
 Tu rencontreras le terme **récursivité** si tu suis une formation de développeur.
 Il s'agit de **répéter** la même opération un certain nombre de fois.
@@ -151,7 +151,7 @@ Tu remarqueras que le flag `-R` est obligatoire pour copier un répertoire, mêm
 ⬇️(**Une fois n'est pas coutume, ne reproduis PAS les commandes ci-dessous sur ta machine 🙏🙏**)
 ![sudo rm -rf /](images/sudo-rm-rf.jpg)
 
-#### Exemple 1: Supprimer les doublons
+### Exemple 1: Supprimer les doublons
 
 Après les exemples de `cp`, tu te retrouves avec des doublons, que tu peux voir en lançant `find` - qui affiche le **contenu de l'arborescence** du répertoire courant.
 
@@ -163,7 +163,7 @@ rm ap* banana
 
 Là encore, il est possible de passer plusieurs fichiers en paramètre, et d'utiliser une *wildcard* pour entrer moins de caractères.
 
-#### Exemple 2: supprimer récursivement un répertoire
+### Exemple 2: supprimer récursivement un répertoire
 
 La commande `rmdir` ne permettant pas d'**effacer un répertoire non-vide**, on peut utiliser `rm` avec l'option `-r` (récursif) pour y parvenir :
 
@@ -197,7 +197,7 @@ Une ressource qui couvre les mêmes commandes que cette ressource, et donne d'au
 
 ---
 
-# 💪 Challenge
+## 💪 Challenge
 
 Tu vas devoir télécharger un fichier planets.zip, que tu récupereras via le terminal.
 
@@ -207,7 +207,7 @@ Pour les installer, tu vas également utiliser le terminal ! Voici les commandes
 
 ### Installer curl et unzip
 
-##### Linux
+#### Linux
 
 ```bash
 sudo apt-get install -y curl unzip
@@ -215,7 +215,7 @@ sudo apt-get install -y curl unzip
 
 (sudo avant une commande t'accorde temporairement des privilèges administratifs, qui sont nécessaires pour installer un logiciel).
 
-##### MacOS
+#### MacOS
 
 ```bash
 brew install curl unzip
@@ -223,7 +223,7 @@ brew install curl unzip
 
 (curl est censé être livré avec MacOS, donc `brew install unzip` devrait suffire).
 
-##### Windows
+#### Windows
 
 Rien à faire, puisque curl et unzip sont installés par défaut avec Git Bash !
 
@@ -240,7 +240,7 @@ unzip planets.zip
 
 ---
 
-## Challenge
+### Challenge
 
 Cette archive contient des images de planètes réelles et fictives. Une fois que tu as extrait ses fichiers, utilise l'explorateur de fichiers de ton système pour visualiser les images qu'elle contient.
 
@@ -270,7 +270,7 @@ Le résultat de tes efforts comprendra :
 
 ---
 
-# 🧐 Critères de réussite
+### 🧐 Critères de réussite
 
 - [ ] Avoir bien organisé les planètes !
 - [ ] N'avoir utilisé que le terminal :)
